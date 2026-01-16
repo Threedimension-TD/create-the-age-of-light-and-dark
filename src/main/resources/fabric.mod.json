@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ald",
+  "version": "${version}",
+  "name": "ALD",
+  "description": "TD还没想好说什么",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/ald/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.threedimension.ald.ald.client.AldDataGenerator"
+    ],
+    "client": [
+      "com.threedimension.ald.ald.client.AldClient"
+    ],
+    "main": [
+      "com.threedimension.ald.ald.Ald"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
